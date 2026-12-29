@@ -8,4 +8,6 @@ The creator sets a starting share, an interval and a floor. What they stop getti
 - **Site:** [halvepad.fun](https://halvepad.fun), with a [simulator](https://halvepad.fun/simulator) to try your own numbers
 - **X:** [@halvedotfun](https://x.com/halvedotfun)
 
-Pre-launch: token creation is switched off, and no official HALVE token has been published.
+**$HALVE:** [`B3wuWt5QqVVTToRCwaMZfe3CXxU7fys7CYsEnDRnspDC`](https://solscan.io/token/B3wuWt5QqVVTToRCwaMZfe3CXxU7fys7CYsEnDRnspDC)
+
+Launching your own token on the site is not open yet.
